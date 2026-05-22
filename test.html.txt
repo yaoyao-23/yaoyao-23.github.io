@@ -1,0 +1,1 @@
+<a href="https://open.weixin.qq.com/connect/oauth2/authorize?appid=wxf4769dbe158e1599&redirect_uri=https%3A%2F%2Fyaoyao-23.github.io%2Ftest.html&response_type=code&scope=snsapi_base&state=auth#wechat_redirect">点我测试</a>
